@@ -6,13 +6,13 @@
 
 I’m driven to understand how things work and how they can work better. As a Senior Digital Customer Success Manager at Alteryx, I help teams adopt analytics tools and use them to solve everyday problems.
 
-Outside work, I built and maintain ANIESH PREP, a study platform for the Claude Certified Architect – Foundations exam. I’m working toward building a software business of my own.
+Outside work, I built and maintain ANIESH PREP, a study platform for the [Claude Certified Architect – Foundations](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) exam. I’m working toward building a software business of my own.
 
 Bengaluru, India · [Portfolio](https://aniesh.lovable.app) · [LinkedIn](https://www.linkedin.com/in/anieshkumar/) · [X](https://twitter.com/AgentAniesh)
 
 ## ANIESH PREP
 
-I built and maintain an independent study platform for the Claude Certified Architect – Foundations exam. Its standout feature, **Architecture Lens**, lets learners experiment with changing constraints and understand how and why architectural decisions evolve. The platform also includes 125 original practice questions, timed mock exams, and progress tracking.
+I built and maintain an independent study platform for the [Claude Certified Architect – Foundations](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) exam. Its standout feature, **Architecture Lens**, lets learners experiment with changing constraints and understand how and why architectural decisions evolve. The platform also includes 125 original practice questions, timed mock exams, and progress tracking.
 
 [Try Architecture Lens](https://prep.aniesh.com/projects/lensdemo) · [Explore ANIESH PREP](https://prep.aniesh.com/) · [Read the build note](https://www.aniesh.com/projects/buildnotes/)
 
