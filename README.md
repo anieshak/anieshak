@@ -6,7 +6,7 @@
 
 I’m driven to understand how things work and how they can work better. As a Senior Digital Customer Success Manager at Alteryx, I help teams adopt analytics tools and use them to solve everyday problems.
 
-Outside work, I built and maintain ANIESH PREP, a study platform for the [Claude Certified Architect – Foundations](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) exam. I’m working toward building a software business of my own.
+Outside work, I build software independently. I created and maintain [**ANIESH PREP**](https://prep.aniesh.com/), a study platform where people preparing for the [Claude Certified Architect – Foundations](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) exam can practice making architectural decisions through realistic scenarios.
 
 Bengaluru, India · [Portfolio](https://aniesh.lovable.app) · [LinkedIn](https://www.linkedin.com/in/anieshkumar/) · [X](https://twitter.com/AgentAniesh)
 
@@ -22,8 +22,8 @@ I built and maintain an independent study platform for the [Claude Certified Arc
 
 ## What I’m exploring
 
-- **Building and running my own products.** Building ANIESH PREP has made me curious about everything that goes into running a web application, from authentication and saved progress to troubleshooting issues when things go wrong. I'm learning Python and using Postman to better understand how applications communicate through APIs.
-- **AI and automation for customer success.** I'm exploring how AI agents and workflow automation can help investigate customer accounts, identify potential risks, and uncover declining product engagement. I built an Alteryx workflow using fictional account data to flag declining product usage, then experimented with [Alteryx Skills](https://github.com/alteryx/skills) to understand how AI can inspect workflows and how to independently validate its findings.
+- **Driving product development from concept to launch and beyond** - Building [ANIESH PREP](https://prep.aniesh.com/) has sparked my curiosity about the entire engineering ecosystem behind a web application—not just building features, but understanding what makes an application work seamlessly. From authentication and progress tracking to debugging and troubleshooting real-world issues, I enjoy exploring every layer of the product. I'm actively strengthening my technical foundation by learning Python and using Postman to understand API integrations and how different systems communicate. My goal is to go beyond simply building products and develop a deeper understanding of how to build, operate, and continuously improve them.
+- **Automation for customer adoption -** I built an Alteryx workflow with fictional account data to flag declining product usage so a customer success team can decide where to investigate. I used [Alteryx Skills](https://github.com/alteryx/skills) to explore how AI could review the workflow and how I could independently verify its findings.
 
 ## Beyond my work
 
