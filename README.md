@@ -6,7 +6,8 @@
 
 I’m driven to understand how things work and how they can work better. As a Senior Digital Customer Success Manager at Alteryx, I help teams adopt analytics tools and use them to solve everyday problems.
 
-Outside work, I build software independently. I created and maintain [**ANIESH PREP**](https://prep.aniesh.com/), a study platform where people preparing for the [Claude Certified Architect – Foundations](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) exam can practice making architectural decisions through realistic scenarios.
+Outside work, I build software independently.\
+I built and maintain **ANIESH PREP**, a study platform where people preparing for the [Claude Certified Architect – Foundations](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) exam can practice making architectural decisions through realistic scenarios.
 
 Bengaluru, India · [Portfolio](https://aniesh.lovable.app) · [LinkedIn](https://www.linkedin.com/in/anieshkumar/) · [X](https://twitter.com/AgentAniesh)
 
