@@ -4,7 +4,10 @@
 
 **Intellectually curious. Constructively skeptical.**
 
-<p align="center"><img src="assets/dumma-banner.svg" alt="In loving memory of Dumma" width="100%" /></p>
+<p align="center">
+  <a href="https://anieshak.github.io/dumma-desktop-pet/"><img src="assets/dumma-banner.svg" alt="Dumma walking and jumping" width="100%" /></a><br>
+  <em>In loving memory of Dumma.</em> ❤️
+</p>
 
 I’m driven to understand how things work and how they can work better. As a Senior Digital Customer Success Manager at Alteryx, I help teams adopt analytics tools and use them to solve everyday problems.
 
