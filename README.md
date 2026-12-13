@@ -4,6 +4,8 @@
 
 **Intellectually curious. Constructively skeptical.**
 
+<p align="center"><img src="assets/dumma-banner.svg" alt="In loving memory of Dumma" width="100%" /></p>
+
 I’m driven to understand how things work and how they can work better. As a Senior Digital Customer Success Manager at Alteryx, I help teams adopt analytics tools and use them to solve everyday problems.
 
 Outside work, I build software independently.\
