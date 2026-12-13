@@ -1,13 +1,10 @@
-![Aniesh’s signature on folded paper threaded with red](assets/signature-banner.jpg)
+<a href="https://anieshak.github.io/dumma-desktop-pet/patrol/"><img src="assets/dumma-banner.svg" alt="Dumma walking around Aniesh’s signature — open the full README patrol" width="100%" /></a>
 
 # Aniesh Kumar
 
 **Intellectually curious. Constructively skeptical.**
 
-<p align="center">
-  <a href="https://anieshak.github.io/dumma-desktop-pet/"><img src="assets/dumma-banner.svg" alt="Dumma walking and jumping" width="100%" /></a><br>
-  <em>In loving memory of Dumma.</em> ❤️
-</p>
+<p align="center"><a href="https://anieshak.github.io/dumma-desktop-pet/patrol/"><em>In loving memory of Dumma.</em> ❤️</a></p>
 
 I’m driven to understand how things work and how they can work better. As a Senior Digital Customer Success Manager at Alteryx, I help teams adopt analytics tools and use them to solve everyday problems.
 
