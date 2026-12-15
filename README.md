@@ -12,7 +12,7 @@ I’m driven to understand how things work and how they can work better. As a Se
 Outside work, I build software independently.\
 I built and maintain **ANIESH PREP**, a study platform where people preparing for the [Claude Certified Architect – Foundations](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) exam can practice making architectural decisions through realistic scenarios.
 
-Bengaluru, India · [Portfolio](https://aniesh.lovable.app) · [LinkedIn](https://www.linkedin.com/in/anieshkumar/) · [X](https://twitter.com/AgentAniesh)
+Bengaluru, India · [Aniesh Kumar — Portfolio](https://www.aniesh.com/) · [LinkedIn](https://www.linkedin.com/in/anieshkumar/) · [X](https://twitter.com/AgentAniesh)
 
 ## ANIESH PREP
 
@@ -33,7 +33,7 @@ I built and maintain an independent study platform for the [Claude Certified Arc
 
 ## Beyond my work
 
-- **[Personal portfolio](https://aniesh.lovable.app)** – I showcase the projects I've built and share insights into the ideas, process, and thinking behind them.
+- **[Personal portfolio](https://www.aniesh.com/)** – I showcase the projects I've built and share insights into the ideas, process, and thinking behind them.
 - **Open-source contributions.** I've contributed to freeCodeCamp's documentation, improving its learning resources for [Microsoft Azure](https://github.com/freeCodeCamp/guide/pull/6957) and [containers](https://github.com/freeCodeCamp/guide/pull/6678).
 
 ## Credentials
